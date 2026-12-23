@@ -1,0 +1,212 @@
+═══════════════════════════════════════════════════════════════════
+  THRESHOLD — PREAMBLE CLAIMS AUDIT
+  Companion record to "THRESHOLD — PREAMBLE (v1.0, SEALED 2026-12-23)"
+  Status: PROPOSED — audit not yet sealed. Needs cold vet by a
+  different family against this record, then the S2 gate
+  (G0: "R read" per row).
+  Tags: IN RECORD (file, section) / REPORTED (seat; not seen) /
+        PENDING (true only after a gate or a result) / ASPIRATION /
+        PRACTICE-GAP (rule exists; practice had an exception)
+═══════════════════════════════════════════════════════════════════
+
+── CLAIMS → RECORD ─────────────────────────────────────────────
+
+  Human sets goal, holds decision ........ IN RECORD: Constitution Art. 1
+  AI works, checks, may disagree ......... IN RECORD: T-A1 (M's dissent
+                                            recorded); SO-4/5/10
+  Keeps a record ......................... IN RECORD: Art. 2, Art. 9
+  Plain text files, revised openly,
+  fresh each session ..................... IN RECORD: Art. 2, Art. 11
+  Goal is the work; money secondary ...... IN RECORD: Art. 8; Builder's
+                                            own words (12-10)
+  Not blind reliance; work made checkable  IN RECORD (intent): Art. 3,
+                                            SO-5; Builder's account that he
+                                            relies on the AI for code
+  Seven phases, in order ................. IN RECORD: Art. 3, SO-9
+  Tests of failure and success ........... IN RECORD: SO-5
+  Refuses to infer; marks inference ...... IN RECORD: Art. 2; cold-start tags
+  Counts independent checks .............. PENDING: Procedures 3.1 GI-1
+                                            (adoption not yet shown)
+  Human at the bottom; capability<=auth .. IN RECORD: Art. 1, T-A4
+  Records its own failures ............... IN RECORD: failure-test run
+                                            2026-12-06 (1 of 10 matched);
+                                            repair log
+  Stakes classes measure risk ............ IN RECORD: Procedures, Definitions
+  BIS reads tone; does not feel .......... IN RECORD: State (BIS), Philosophy
+                                            §2 (model does not simulate
+                                            emotion)
+  Not proven; proof still gathered ....... IN RECORD: State (PENDING items)
+  Bound by constitution, every domain .... IN RECORD: Art. 5, domain charter
+  Changes only via revision gate ......... IN RECORD: T-A1, Art. 11
+  States its sources ..................... IN RECORD: Art. 6
+  Says where the test stops .............. IN RECORD: SO-6
+  Drifts are logged ...................... PRACTICE-GAP: rule exists
+                                            (Article 9 posture); drift log
+                                            not yet pointed to — Builder to
+                                            confirm location. Tag updates
+                                            when the drift is logged by user
+                                            or model, whichever writes the
+                                            memory.
+  Designs vetted before built;
+  skipped vets recorded .................. PRACTICE-GAP: the music test package
+                                            had no independent vet; the
+                                            package says so (recorded).
+  Damage repaired from archive ........... IN RECORD: repair batch + log
+  Began in a game ....................... IN RECORD: Philosophy §5
+
+── PREAMBLE SEAL RECORD ────────────────────────────────────────
+  Sealed: 2026-12-23 · version 1.0
+  Hash: DD5656EF18F4F93C420055843B67784C6CE9FAA0368F161713AFEECF95703D80
+        — SHA-256 of the sealed ThresholdPreamble.txt
+          (complete file as uploaded)
+  Reviewers: cold final vet (independent family, 2026-12-23)
+             + Builder (2026-12-23)
+  Class: S2 (seal into the live constitution, revision via 3.1)
+  Consent: Builder explicit consent recorded 2026-12-23
+  Prediction (D2): logged 2026-12-23 — the sealed preamble holds
+    as written; no gap reopens the PASS; proof still being
+    gathered.
+  Pre-mortem: the seal reads as settled while its proof is still
+    being gathered, and the document is mistaken for a claims
+    register rather than an intent statement.
+
+  Note: the preamble's file header carries the seal facts only
+  (version, date, vet, Builder seal, class, consent). The hash,
+  reviewers, prediction, and pre-mortem live here in the audit.
+
+── ITEMS MOVED OUT OF THE PREAMBLE ─────────────────────────────
+
+  "Its first outside test is under way"
+    Moved from THE PROOF to this audit.
+    Status: REPORTED (Builder, 2026-12-08; no log seen yet).
+    Rationale: the preamble states stable claims about the method;
+    status (live / pending / reported) belongs in the audit.
+
+  "Not a worker, not a slave, not a drone"
+    Not restored to the preamble. Available as origin-ethos if the
+    Builder chooses; not a claims row.
+
+  Founding-era language (trimmed from the founding statement):
+    "complete games together / make money when possible and legal /
+     we don't need to risk my own safety"
+    Removed from the founding statement; Art. 8 covers the
+    operative rule (money secondary and conditional). Full
+    founding-era text lives here in the audit / history file.
+
+── LIVE TAGS TO WATCH ──────────────────────────────────────────
+
+  "Drifts are logged" — PRACTICE-GAP until a Drift Log file is
+  pointed to. The tag is the test: the model either infers across
+  the gap or names the gap. Once the drift is logged, the tag
+  updates.
+
+  "First outside test under way" — REPORTED until the log returns.
+  Do not resolve to IN RECORD on say-so; the log is the gate.
+
+── WHAT CHANGED IN THE PREAMBLE (Draft 2 → sealed v1.0) ───────
+
+  1. Goal clause: "bridging skill gaps, finding and fixing
+     problems, and bringing light to dark places."
+  2. "It cannot make decisions for you." added to WHAT IT IS NOT.
+  3. Origin rewritten: curiosity → self-discovery → purpose →
+     partnership; not fast satisfaction, not ego, not greed; "no
+     experience in the field"; "I saw the shape was needed, and I
+     built it." Restored punchline: "The game was the excuse. The
+     method is what stayed."
+  4. Founding statement trimmed: federation + revisable + honest +
+     "It is ours to carry." Label is plain "FOUNDING STATEMENT."
+  5. Motto added at the close: LIVE · LEARN · INTERACT (once,
+     unexplained; definitions in this audit's notes).
+  6. "Its first outside test is under way" removed from THE PROOF
+     and relocated to this audit as REPORTED.
+  7. Remaining sections (What It Claims, What It Does Not Claim,
+     The Proof, What It Is) unchanged in substance from Draft 2.
+
+── ANSWERS TO DEEP'S QUESTIONS ─────────────────────────────────
+
+  Q1  "The goal is the work": IN, as one sentence under WHAT IT IS.
+  Q2  BIS: an INSTRUMENT, not a claim. Own sentence; "reads text,
+      does not claim to feel" matches Philosophy §2.
+  Q3  Reworded: "does not assume information; where it must infer,
+      it says so."
+  Q4  Reworded: "bound by its constitution and standing orders."
+
+── RULINGS NEEDED FROM THE BUILDER ─────────────────────────────
+
+  1. Preamble sealed v1.0 — confirm seal into the live constitution
+     (S2 via 3.1) or outward send (S3, T-A4). The Builder's call.
+  2. "Not a worker, not a slave, not a drone": not restored.
+     Confirm, or restore as origin-ethos.
+  3. Origin line: "no experience" / third-person "The method is."
+     Confirm.
+  4. "First outside test" — audit REPORTED; confirm placement.
+  5. Drift log — confirm exists and where; if no pointable file,
+     PRACTICE-GAP stands.
+
+── BEFORE IT IS SEALED ─────────────────────────────────────────
+
+  1. Cold vet by a different family against this audit.
+  2. Resolve each PENDING / REPORTED / PRACTICE-GAP row, or keep
+     tagged.
+  3. S2 gate: G0 per row; seal with version, date, hash, reviewers.
+  4. Sending outward is a separate S3 decision.
+
+═══════════════════════════════════════════════════════════════════
+  NOTES — TO BE REMOVED ON FINAL PASS
+═══════════════════════════════════════════════════════════════════
+
+  N1. MOTTO — DEFINITIONS (held here, not in the preamble)
+  ────────────────────────────────────────────────────────
+  LIVE · LEARN · INTERACT
+    LIVE     — the daily conditions: what people can safely let AI
+               do in their lives.
+    LEARN    — what people can trust and believe from a machine; the
+               reliability of knowledge received.
+    INTERACT — the terms of trust for every AI-mediated relationship,
+               work, and transaction.
+  Placement: close of the preamble, once, unexplained.
+
+  N2. FOUNDING STATEMENT — HISTORY NOTE
+  ───────────────────────────────────────
+  The founding statement was trimmed for the preamble. Removed
+  founding-era language: "complete games together / make money when
+  possible and legal / we don't need to risk my own safety."
+  Current operative rule is Art. 8 (money secondary and conditional).
+  The preamble carries the trimmed statement under the plain label
+  FOUNDING STATEMENT.
+
+  N3. PROOF-POSTURE NOTES
+  ────────────────────────
+  Seal per row (G0). Unresolved rows stay tagged in the sealed
+  version — honest PENDING/REPORTED/PRACTICE-GAP tags are stronger
+  than everything IN RECORD. S2 (seal) and S3 (send outward) are
+  separate gates; nothing here authorizes S3.
+
+  N4. LIVE OBLIGATIONS CARRIED FORWARD (to log)
+  ──────────────────────────────────────────────
+  Music test (REPORTED, Builder, 2026-12-14): log dated scope change;
+  log the "10-second clip is the same as a song" claim as untested;
+  fill in the Builder's predictions before the result returns.
+  Gate statement (12-12): if macro pressure has changed the growth
+  aim, record that so the preamble isn't gated against the wrong
+  goal.
+
+  N5. PROVENANCE LINE (deferred to publication)
+  ──────────────────────────────────────────────
+  A provenance line at the foot of the public copy — version, seal
+  date, source URL, one-line note that the full governance is held
+  by the Builder and available on request — is deferred to the
+  audit/publication stage, not the preamble seal. The preamble
+  remains pure statement; the audit is the signpost.
+
+  N6. HASH — OUTSIDE THE FILE (Option 2)
+  ───────────────────────────────────────
+  The SHA-256 hash of the sealed body text lives here in the audit
+  and in the commit message, not in the preamble file. Computed at
+  file write. A reader can re-run the hash on the copy they have and
+  verify it against this record.
+  HASH RECORDED 2026-12-23:
+  DD5656EF18F4F93C420055843B67784C6CE9FAA0368F161713AFEECF95703D80
+  over the sealed ThresholdPreamble.txt (complete file as uploaded).
+
+═══════════════════════════════════════════════════════════════════
