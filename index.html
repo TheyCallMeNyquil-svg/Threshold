@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THRESHOLD // PREAMBLE</title>
+<style>
+  :root {
+    --bg: #030603;
+    --green: #33ff66;
+    --dim: #1a7a33;
+    --bright: #9dffb4;
+    --amber: #ffb000;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--green);
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  /* scanlines + vignette */
+  body::before {
+    content: "";
+    position: fixed; inset: 0;
+    pointer-events: none;
+    background:
+      repeating-linear-gradient(
+        to bottom,
+        rgba(0,0,0,0) 0px,
+        rgba(0,0,0,0) 2px,
+        rgba(0,0,0,0.25) 3px,
+        rgba(0,0,0,0.25) 4px
+      );
+    z-index: 10;
+  }
+  body::after {
+    content: "";
+    position: fixed; inset: 0;
+    pointer-events: none;
+    background: radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.75) 100%);
+    z-index: 9;
+  }
+  .wrap {
+    max-width: 52rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 5rem;
+    position: relative;
+    z-index: 1;
+    text-shadow: 0 0 6px rgba(51,255,102,0.35);
+  }
+  .boot {
+    color: var(--dim);
+    font-size: 0.8rem;
+    margin-bottom: 1.5rem;
+  }
+  .boot .ok { color: var(--green); }
+  .boot .cmd { color: var(--bright); }
+  .bar {
+    color: var(--dim);
+    letter-spacing: 2px;
+    font-size: 0.75rem;
+    margin: 1.5rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .seal {
+    border: 1px solid var(--dim);
+    padding: 0.9rem 1rem;
+    margin: 0 0 2rem;
+    font-size: 0.78rem;
+    color: var(--dim);
+    line-height: 1.7;
+  }
+  .seal b { color: var(--green); font-weight: normal; }
+  .seal .k { color: var(--amber); }
+  pre.body {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-family: inherit;
+    font-size: 0.92rem;
+    margin: 0;
+  }
+  .h {
+    color: var(--bright);
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+  .rule { color: var(--dim); }
+  .motto {
+    margin-top: 2.5rem;
+    color: var(--bright);
+    letter-spacing: 4px;
+    font-size: 1.05rem;
+  }
+  .cursor {
+    display: inline-block;
+    width: 0.6em;
+    height: 1.1em;
+    background: var(--green);
+    margin-left: 6px;
+    vertical-align: text-bottom;
+    animation: blink 1s steps(1) infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+  .note {
+    color: var(--dim);
+    font-size: 0.72rem;
+    margin-top: 3rem;
+    border-top: 1px dashed var(--dim);
+    padding-top: 1rem;
+  }
+  a { color: var(--green); text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="boot">
+    <div>THRESHOLD.SYS v1.0 <span class="ok">[OK]</span></div>
+    <div>LOADING RECORD ..................... <span class="ok">OK</span></div>
+    <div>VERIFYING SEAL ..................... <span class="ok">PASS</span></div>
+    <div>CONNECTION ESTABLISHED // <span class="cmd">SECURE</span></div>
+  </div>
+
+  <div class="bar">═══════════════════════════════════════════════════════════════════</div>
+
+  <div class="seal">
+    <b>$ cat SEAL</b><br>
+    <span class="k">SEALED</span> — version 1.0 · 2026-12-23<br>
+    <span class="k">COLD VET</span> — PASS (independent family, cold final vet, 2026-12-23)<br>
+    <span class="k">BUILDER</span> — sealed 2026-12-23<br>
+    <span class="k">CLASS</span> — S2<br>
+    <span class="k">CONSENT</span> — Builder explicit consent recorded 2026-12-23
+  </div>
+
+<pre class="body">
+<span class="h">WHAT THRESHOLD IS</span>
+Threshold is a method for a human and an AI to work together and
+keep the work honest. The human sets the goal and holds the
+decision. The AI does work, checks it, can disagree, and keeps a
+record. It lives in plain text files, is revised in the open, and
+begins every session fresh from those files. The goal is the work:
+bridging skill gaps, finding and fixing problems, and bringing
+light to dark places. Money is secondary and conditional.
+
+<span class="h">WHAT IT IS NOT</span>
+It is not a task-completion platform, and it is not a toy. It is
+not AI replacing the human. It is not blind reliance: where the
+human cannot do the work alone, the method makes the AI's work
+checkable, through tests, independent checks, and the record. It
+cannot make decisions for you.
+
+<span class="h">WHAT IT CLAIMS</span>
+It requires seven phases, in order; no artifact skips one. It
+requires tests of failure as well as success. It refuses to infer
+across a gap, and it marks what it infers. It counts independent
+checks, not agreeing voices. It keeps the human at the bottom of
+the stack: capability never exceeds authority. It records what
+happened, including its own failures. It uses two instruments:
+stakes classes, which measure risk, and the Builder Interrupt
+Scale, which reads the human's tone so the AI can calibrate. The
+scale reads text; it does not claim to feel.
+
+<span class="h">WHAT IT DOES NOT CLAIM</span>
+It does not claim to have all the answers, or to be free of
+mistakes: it expects them, tests for them, and records them. It
+does not assume information; where it must infer, it says so. It
+does not claim what it cannot test; it says where the test stops.
+It does not claim ownership of what it did not author; it states
+its sources. It is bound by its constitution and standing orders,
+in root and in every domain, and changes them only through its
+revision gate. It does not claim to be proven. It is built and
+operating, and its proof is still being gathered.
+
+<span class="h">THE PROOF</span>
+The proof is the record, carried from session to session by the
+human at the bottom of the stack. Drifts are logged. Designs are
+vetted before they are built; a vet that is skipped is recorded as
+skipped. Damage found is repaired from the archive and written
+down.
+
+<span class="h">WHERE IT CAME FROM</span>
+Threshold began as a curiosity to help me understand a skill I
+did not have. What happened is a journey of self-discovery and
+purpose, born from a partnership. Not a desire for fast
+satisfaction, not ego-driven, not driven by greed. The method is
+one of a kind, built from a mind with no experience in the field.
+I saw the shape was needed, and I built it. The game was the
+excuse. The method is what stayed.
+
+<span class="h">FOUNDING STATEMENT</span>
+The federation is the builder, the model, and the record. It is
+revisable by design. It is honest by discipline. It is ours to
+carry.
+</pre>
+
+  <div class="motto">LIVE · LEARN · INTERACT<span class="cursor"></span></div>
+
+  <div class="note">
+    Threshold — Preamble (v1.0, sealed 2026-12-23). Sealed artifact: ThresholdPreamble.txt (hash covers the sealed text). This page is a reading copy. The full governance is held by the Builder; available on request.
+  </div>
+
+</div>
+</body>
+</html>
